@@ -1,0 +1,1 @@
+# AlgoSafe — tests package

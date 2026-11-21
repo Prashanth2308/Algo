@@ -1,0 +1,17 @@
+# AlgoSafe — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# System monitoring — reads CPU, RAM, disk, and network stats from the OS
+psutil>=5.9.0
+
+# Test framework
+pytest>=7.0.0
+
+# REST API framework and CORS (Phase 2A)
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# AI anomaly detection — Isolation Forest (Phase 4A)
+# scikit-learn requires numpy; both must be listed for clean fresh installs
+scikit-learn>=1.3.0
+numpy>=1.24.0
