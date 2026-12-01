@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AlgoSafe — Privacy-First Hybrid Cloud & Edge AIOps Platform
 
 **Autonomous Infrastructure Monitoring · Pre-flight Privacy Enforcement · Local Machine Learning · Root-Cause Analysis**  
@@ -197,3 +198,6 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 #   a l g o s a f e  
  #   a l g o s a f e  
  
+=======
+# Algo
+>>>>>>> 464e605f300f09fbe33612085c42c5dedd82e2d1
