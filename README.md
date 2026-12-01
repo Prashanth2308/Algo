@@ -194,3 +194,5 @@ AlgoSafe guarantees that historical metrics, alerts, anomalies, and incidents st
 ## License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+#   a l g o s a f e  
+ 
